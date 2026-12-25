@@ -15,7 +15,7 @@ import flowers1 from "@/assets/landscaping-flowers-1.jpg";
 import flowers2 from "@/assets/landscaping-flowers-2.jpg";
 import flowers3 from "@/assets/landscaping-flowers-3.jpg";
 
-const FLOWERS_1_ALT = "Colorful flower beds and landscaping";
+const FLOWERS_1_ALT = "Curved garden bed with orange marigolds, purple flowers and green shrubs along a manicured lawn";
 
 const LandscapingPage = () => (
   <SiteLayout>
@@ -45,7 +45,7 @@ const LandscapingPage = () => (
     </Section>
 
     <Section bg="mint">
-      <SplitCard imageFirst images={[{ src: flowers2, alt: "Beautiful yellow flowers at sunset" }]}>
+      <SplitCard imageFirst images={[{ src: flowers2, alt: "Cluster of yellow flowers in a garden bed glowing in warm evening light" }]}>
         <H2>
           Our Kansas City <Accent>Landscaping Services</Accent>
         </H2>
@@ -93,7 +93,7 @@ const LandscapingPage = () => (
     </Section>
 
     <Section bg="mint">
-      <SplitCard images={[{ src: flowers3, alt: "Spring blossoms and colorful landscaping" }]}>
+      <SplitCard images={[{ src: flowers3, alt: "Pink cherry blossoms on a branch above yellow daffodils, with a house and lawn behind" }]}>
         <H2>
           <Accent>Residential Landscaping</Accent> Services
         </H2>

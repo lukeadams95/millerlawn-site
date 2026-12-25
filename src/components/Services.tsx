@@ -52,6 +52,7 @@ const services = [
   {
     title: "Christmas Lights",
     image: christmasImage,
+    alt: "Two-story home at night in the snow, outlined with warm white Christmas lights on the roof and wrapped around the trees",
     icon: ICONS.sparkle,
     description: "Professional design and installation for spectacular holiday displays.",
     details:
@@ -66,16 +67,18 @@ export const ServiceCard = ({
   title,
   image,
   icon,
+  alt,
   children,
 }: {
   title: string;
   image: string;
   icon: string;
+  alt?: string;
   children: React.ReactNode;
 }) => (
   <div className="flex-[0_1_calc((100%-80px)/3)] min-w-[min(100%,300px)] bg-white text-ink border border-rule rounded-2xl shadow-[0_4px_18px_rgba(38,42,39,.08)] overflow-hidden flex flex-col">
     <div className="relative h-[210px] bg-ink">
-      <img src={image} alt={title} loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
+      <img src={image} alt={alt ?? title} loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
     </div>
     <div className="flex-1 px-[30px] pb-[30px] flex flex-col gap-3.5">
       <div className="relative w-20 h-20 rounded-[14px] bg-brand-wash border-4 border-white flex items-center justify-center -mt-10 mb-2.5">
@@ -106,7 +109,7 @@ const Services = () => {
       </SectionIntro>
       <ServiceCardRow>
         {services.map((service, i) => (
-          <ServiceCard key={service.title} title={service.title} image={service.image} icon={service.icon}>
+          <ServiceCard key={service.title} title={service.title} image={service.image} icon={service.icon} alt={service.alt}>
             <p className="m-0 mb-auto text-[19px] text-ink">{service.description}</p>
             <button
               onClick={() => setOpen((o) => ({ ...o, [i]: !o[i] }))}

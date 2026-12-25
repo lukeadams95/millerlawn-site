@@ -16,7 +16,7 @@ import lights1 from "@/assets/christmas-lights-1.jpg";
 import lights2 from "@/assets/christmas-lights-2.jpg";
 import lights3 from "@/assets/christmas-lights-3.jpg";
 
-const LIGHTS_1_ALT = "Beautiful home with Christmas lights display";
+const LIGHTS_1_ALT = "Two-story home at night in the snow, outlined with warm white Christmas lights on the roof and wrapped around the trees";
 
 // Warm glow, like light from a house, over the deep green band
 const holidayGlow = {
@@ -73,7 +73,7 @@ const ChristmasLightsPage = () => (
     </Section>
 
     <Section bg="mint">
-      <SplitCard imageFirst images={[{ src: lights2, alt: "House with icicle lights and wreaths" }]}>
+      <SplitCard imageFirst images={[{ src: lights2, alt: "Two-story house at dusk with warm white lights along the roof edges and wreaths in the windows, snow on the ground" }]}>
         <H2>
           <Accent>Custom Designs</Accent> for Every Property
         </H2>
@@ -102,7 +102,7 @@ const ChristmasLightsPage = () => (
     </Section>
 
     <Section>
-      <SplitCard images={[{ src: lights3, alt: "Festive Christmas market with lights" }]}>
+      <SplitCard images={[{ src: lights3, alt: "Wooden deck and pergola at dusk strung with warm outdoor lights, snow-dusted planters and a lit small tree" }]}>
         <H2>
           <Accent>Full-Service</Accent> Holiday Lighting
         </H2>

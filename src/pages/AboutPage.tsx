@@ -14,7 +14,7 @@ import {
 import hardscaping from "@/assets/miller-hardscaping.jpg";
 import flowers from "@/assets/miller-landscaping-flowers.jpg";
 
-const FLOWERS_ALT = "Beautiful landscape with colorful flowers and pristine lawn";
+const FLOWERS_ALT = "Curved flower bed with red, white and purple flowers edged with stone blocks beside a green lawn";
 
 const coreValues: [string, string][] = [
   ["Whatever It Takes", "We'll do today what others won't, so tomorrow we can do what others can't."],
@@ -48,7 +48,7 @@ const AboutPage = () => (
     <Section>
       <SplitCard
         images={[
-          { src: hardscaping, alt: "Professional hardscaping with stone steps and retaining walls" },
+          { src: hardscaping, alt: "Natural stone steps climbing between low stone retaining walls, surrounded by shrubs and trees" },
           { src: flowers, alt: FLOWERS_ALT },
         ]}
       >

@@ -18,7 +18,7 @@ import gutterCleaning from "@/assets/gutter-cleaning.jpg";
 import gutterGuard1 from "@/assets/gutter-guard-1.jpg";
 import gutterGuard2 from "@/assets/gutter-guard-2.jpg";
 
-const GUTTER_CLEANING_ALT = "Professional gutter cleaning service removing leaves";
+const GUTTER_CLEANING_ALT = "Gloved hand scooping wet autumn leaves out of a white rain gutter";
 
 const GutterServicesPage = () => (
   <SiteLayout>
@@ -101,8 +101,8 @@ const GutterServicesPage = () => (
       <SplitCard
         imageFirst
         images={[
-          { src: gutterGuard1, alt: "Close-up of gutter guard installation" },
-          { src: gutterGuard2, alt: "Gutter guard mesh protection system" },
+          { src: gutterGuard1, alt: "Close-up of a black mesh gutter guard fitted over a rain gutter below a shingled roof" },
+          { src: gutterGuard2, alt: "Mesh gutter guard on a rain gutter with a few fallen autumn leaves resting on top" },
         ]}
       >
         <H2>
