@@ -17,7 +17,7 @@ import ridingMower from "@/assets/riding-mower.jpg";
 import mowerBlades from "@/assets/mower-blades.jpg";
 import lawnEdging from "@/assets/lawn-edging.jpg";
 
-const RIDING_MOWER_ALT = "Professional riding mower maintaining commercial property lawn";
+const RIDING_MOWER_ALT = "Red riding lawn mower parked on a green lawn in a backyard with trees";
 
 const LawnMowingPage = () => (
   <SiteLayout>
@@ -139,8 +139,8 @@ const LawnMowingPage = () => (
       <SplitCard
         imageFirst
         images={[
-          { src: mowerBlades, alt: "Close-up of professional lawn mower blades cutting grass" },
-          { src: lawnEdging, alt: "Professional lawn edging and trimming services" },
+          { src: mowerBlades, alt: "Close-up of the underside of a red mower deck over green grass" },
+          { src: lawnEdging, alt: "String trimmer cutting along the edge of a lawn beside a mulched garden bed" },
         ]}
       >
         <H2>

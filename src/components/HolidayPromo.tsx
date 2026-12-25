@@ -38,7 +38,7 @@ const HolidayPromo = () => (
         <div className="relative flex-[1_1_380px] min-h-[420px] bg-ink">
           <img
             src={christmasImage}
-            alt="Christmas light installation in Kansas City"
+            alt="Two-story home at night in the snow, outlined with warm white Christmas lights on the roof and wrapped around the trees"
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover"
           />

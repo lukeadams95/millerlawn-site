@@ -16,7 +16,7 @@ import sprinkler1 from "@/assets/irrigation-sprinkler-1.jpg";
 import sprinkler2 from "@/assets/irrigation-sprinkler-2.jpg";
 import sprinkler3 from "@/assets/irrigation-sprinkler-3.jpg";
 
-const SPRINKLER_1_ALT = "Irrigation sprinkler system in action";
+const SPRINKLER_1_ALT = "Pop-up sprinkler head spraying water across a green lawn";
 
 const IrrigationPage = () => (
   <SiteLayout>
@@ -83,7 +83,7 @@ const IrrigationPage = () => (
     </Section>
 
     <Section>
-      <SplitCard imageFirst images={[{ src: sprinkler3, alt: "Irrigation system repair and maintenance" }]}>
+      <SplitCard imageFirst images={[{ src: sprinkler3, alt: "Sprinkler spraying water over a green front lawn in front of a house" }]}>
         <H2>
           Irrigation <Accent>Repair &amp; Maintenance</Accent>
         </H2>
@@ -121,7 +121,7 @@ const IrrigationPage = () => (
     </Section>
 
     <Section>
-      <SplitCard imageMinHeight={380} images={[{ src: sprinkler2, alt: "Professional irrigation system installation" }]}>
+      <SplitCard imageMinHeight={380} images={[{ src: sprinkler2, alt: "Sprinkler head watering a green lawn in morning sunlight" }]}>
         <H2>
           Save Time. Save Water. <Accent>Grow Better.</Accent>
         </H2>
